@@ -1,9 +1,9 @@
-# Package name
+# Ingenium
 <pre>
-  pip install package-name
+  pip install ingenium
 </pre>
 Then:
 ```Python
   # Python
-  import package_name
+  import ingenium
 ```
